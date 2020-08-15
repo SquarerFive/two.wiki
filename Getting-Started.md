@@ -21,6 +21,10 @@ Now click "Advanced Options" and tick "Recurse submodules". This allows git to c
 
 Click "Clone". This may take a while to complete.
 
+Once it has finished cloning, click on the "Repository" tab and then "Git LFS > Initialize Repository", then click "Git LFS > Pull LFS Content".
+This must be done to access most assets in the project.
+![](https://github.com/SquarerFive/two/blob/master/Docs/Images/Sourcetree_LFSRepo.png)
+
 ## Copying the assets
 Once it is done, head into the folder where you cloned the repository. All third-party assets will be stored in the twoassets/ folder. Open it and copy all of the folders into the Content/ folder.
 
