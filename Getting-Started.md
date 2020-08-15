@@ -13,16 +13,17 @@ Install it and head into the clone tab, set the clone url to https://github.com/
 
 It should look like this:
 
-![Clone screen](https://media.discordapp.net/attachments/701295205764300880/744028282143506553/unknown.png)
+![Clone screen](https://github.com/SquarerFive/two/blob/master/Docs/Images/Sourcetree_Clone.png)
 
 Now click "Advanced Options" and tick "Recurse submodules". This allows git to clone any other dependencies a submodule may require so the project can successfully build.
 
-![Recurse submodules](https://media.discordapp.net/attachments/701295205764300880/744028681080406086/unknown.png)
+![Recurse submodules](https://github.com/SquarerFive/two/blob/master/Docs/Images/Sourcetree_Recursive.png)
 
 Click "Clone". This may take a while to complete.
 
 Once it has finished cloning, click on the "Repository" tab and then "Git LFS > Initialize Repository", then click "Git LFS > Pull LFS Content".
 This must be done to access most assets in the project.
+
 ![](https://github.com/SquarerFive/two/blob/master/Docs/Images/Sourcetree_LFSRepo.png)
 
 ## Copying the assets
@@ -34,4 +35,11 @@ Any third-party assets imported into Unreal Engine will need to be stored in Con
 Once you are satisfied with your changes, head into Tools/ and run "run_update_twoassets.bat" in CMD/Powershell (windows) or "update_twoassets.py" in Python - this copies back any modified third-party and megascan files back into the twoassets folder.
 
 ## Commit and push the changes
- 
+
+Open Sourcetree and right click on "Submodules > twoassets" 
+
+![](https://github.com/SquarerFive/two/blob/master/Docs/Images/Sourcetree_Submodule.png)
+
+Stage any of your changes and then click push. 
+
+Go back into the main two/ repository and then you should see the twoassets submodule in the changes. Stage that change, commit and then push.
