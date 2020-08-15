@@ -1,0 +1,33 @@
+# Getting started
+
+Note: Message me on Discord (SquarerFive#1337) or visit the support discord server for access to the twoassets (https://github.com/squarerFive/twoassets) repository. This repository is not required to build the project but contains the environment, animation and weapon assets that are used in the project.
+
+## Requirements
+Python 3.7 or later
+Sourcetree (or any other git client).
+
+## Cloning the repository
+In this tutorial, I am using SourceTree which is free: https://www.sourcetreeapp.com/
+
+Install it and head into the clone tab, set the clone url to https://github.com/SquarerFive/two.git 
+
+It should look like this:
+
+![Clone screen](https://media.discordapp.net/attachments/701295205764300880/744028282143506553/unknown.png)
+
+Now click "Advanced Options" and tick "Recurse submodules". This allows git to clone any other dependencies a submodule may require so the project can successfully build.
+
+![Recurse submodules](https://media.discordapp.net/attachments/701295205764300880/744028681080406086/unknown.png)
+
+Click "Clone". This may take a while to complete.
+
+## Copying the assets
+Once it is done, head into the folder where you cloned the repository. All third-party assets will be stored in the twoassets/ folder. Open it and copy all of the folders into the Content/ folder.
+
+## Adding & modifying assets
+Any third-party assets imported into Unreal Engine will need to be stored in Content/ThirdParty. 
+
+Once you are satisfied with your changes, head into Tools/ and run "run_update_twoassets.bat" in CMD/Powershell (windows) or "update_twoassets.py" in Python - this copies back any modified third-party and megascan files back into the twoassets folder.
+
+## Commit and push the changes
+ 
