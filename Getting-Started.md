@@ -3,7 +3,7 @@
 Note: Message me on Discord (SquarerFive#1337) or visit the support discord server for access to the twoassets (https://github.com/squarerFive/twoassets) repository. This repository is not required to build the project but contains the environment, animation and weapon assets that are used in the project.
 
 ## Requirements
-* [Python 3](python.org) or later
+* [Python 3](https://python.org) or later
 * [Sourcetree](https://www.sourcetreeapp.com/) (or any other git client).
 
 ## Cloning the repository
