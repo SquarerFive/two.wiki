@@ -13,18 +13,18 @@ Install it and head into the clone tab, set the clone url to https://github.com/
 
 It should look like this:
 
-![Clone screen](https://github.com/SquarerFive/two/blob/master/Docs/Images/Sourcetree_Clone.png)
+![Clone screen](https://github.com/SquarerFive/two/blob/master/Docs_/Images/Sourcetree_Clone.png)
 
 Now click "Advanced Options" and tick "Recurse submodules". This allows git to clone any other dependencies a submodule may require so the project can successfully build.
 
-![Recurse submodules](https://github.com/SquarerFive/two/blob/master/Docs/Images/Sourcetree_Recursive.png)
+![Recurse submodules](https://github.com/SquarerFive/two/blob/master/Docs_/Images/Sourcetree_Recursive.png)
 
 Click "Clone". This may take a while to complete.
 
 Once it has finished cloning, click on the "Repository" tab and then "Git LFS > Initialize Repository", then click "Git LFS > Pull LFS Content".
 This must be done to access most assets in the project.
 
-![](https://github.com/SquarerFive/two/blob/master/Docs/Images/Sourcetree_LFSRepo.png)
+![](https://github.com/SquarerFive/two/blob/master/Docs_/Images/Sourcetree_LFSRepo.png)
 
 ## Copying the assets
 Once it is done, head into the folder where you cloned the repository. All third-party assets will be stored in the twoassets/ folder. Open it and copy all of the folders into the Content/ folder.
@@ -38,7 +38,7 @@ Once you are satisfied with your changes, head into Tools/ and run "run_update_t
 
 Open Sourcetree and right click on "Submodules > twoassets" 
 
-![](https://github.com/SquarerFive/two/blob/master/Docs/Images/Sourcetree_Submodule.png)
+![](https://github.com/SquarerFive/two/blob/master/Docs_/Images/Sourcetree_Submodule.png)
 
 Stage any of your changes and then click push. 
 
